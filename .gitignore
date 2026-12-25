@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Dataset and generated embeddings
+data/
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+# Model outputs
+checkpoints/
+models/
+runs/
+logs/
+
+# Secrets and environment variables
+.env
+.env.*
+!.env.example
+
+# System files
+.DS_Store
+Thumbs.db
